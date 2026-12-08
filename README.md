@@ -8,6 +8,7 @@ Personal portfolio of **Luiz Ricardo E. de Souza**, Senior Software Engineer (Ja
 
 - **Home**: summary, key achievements, skills and CV download
 - **Experience**: career timeline
+- **Projects**: featured work, with an animated demo and screenshots
 - **GitHub**: profile and public repositories, loaded live from the GitHub REST API
 
 ## Tech

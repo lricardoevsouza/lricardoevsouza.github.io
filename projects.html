@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.className="js"</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Luiz Ricardo E. de Souza | Watch &amp; Learn: Nihongo</title>
+  <meta name="description" content="Projects by Luiz Ricardo E. de Souza. Featured: Watch & Learn: Nihongo, a web app that transcribes Japanese video and audio with kanji, kana, romaji, translation and a built-in dictionary.">
+  <meta name="author" content="Luiz Ricardo Evangelista de Souza">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0a0e14">
+  <link rel="canonical" href="https://lricardoevsouza.github.io/projects.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Luiz Ricardo E. de Souza">
+  <meta property="og:title" content="Projects — Luiz Ricardo E. de Souza">
+  <meta property="og:description" content="Watch & Learn: Nihongo. Learn Japanese from real videos with synced transcripts, translation and a tap-to-look-up dictionary.">
+  <meta property="og:url" content="https://lricardoevsouza.github.io/projects.html">
+  <meta property="og:image" content="https://lricardoevsouza.github.io/assets/img/projects/watch-learn/transcription-1600.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/img/projects/watch-learn/transcription-1600.webp">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Watch & Learn: Nihongo",
+      "url": "https://mywatchlearn.online/",
+      "description": "Transcribe Japanese video and audio with kana, romaji, translation and a built-in dictionary, and follow along word by word.",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web browser",
+      "image": "https://lricardoevsouza.github.io/assets/img/projects/watch-learn/transcription-1600.webp",
+      "inLanguage": "ja",
+      "author": { "@type": "Person", "name": "Luiz Ricardo Evangelista de Souza", "url": "https://lricardoevsouza.github.io/" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lricardoevsouza.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "Projects", "item": "https://lricardoevsouza.github.io/projects.html" }
+      ]
+    }
+  ]
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="brand" href="./"><span class="prompt">~/</span>luiz-ricardo<span class="cursor" aria-hidden="true"></span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="./">Home</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="github.html">GitHub</a></li>
+        <li><a class="btn btn-primary btn-sm" href="assets/cv/Luiz-Ricardo-Souza-Senior-Software-Engineer.pdf" download>Download CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">ls ~/projects</span>
+        <h1>Projects</h1>
+        <p>Products I designed and built end to end, from idea to production.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:24px" aria-labelledby="wl-title">
+      <div class="container">
+        <article class="card project reveal">
+          <header class="project-head">
+            <img class="logo" src="assets/img/projects/watch-learn/logo.png" alt="Watch &amp; Learn logo" width="64" height="64">
+            <div class="titles">
+              <h2 id="wl-title">Watch &amp; Learn: Nihongo <span class="badge-live"><span class="status-dot" aria-hidden="true"></span>live</span></h2>
+              <p class="tagline">Learn Japanese from the videos you already watch.</p>
+            </div>
+            <a class="btn btn-primary" href="https://mywatchlearn.online/" target="_blank" rel="noopener">
+              Visit mywatchlearn.online
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </header>
+
+          <!-- Animated demo: logo, synced transcript, click a word, dictionary -->
+          <div class="demo">
+            <div class="demo-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="demo-url"><span class="proto">https://</span><b>mywatchlearn.online</b></span>
+              <button class="demo-toggle" type="button" aria-pressed="false" id="demo-toggle" aria-label="Pause demo">❚❚<span class="lbl"> pause</span></button>
+            </div>
+            <div class="stage" id="demo-stage" role="img" aria-label="Demo: the app transcribes a Japanese dialogue with kanji, kana, romaji and English translation; clicking the word 教室 opens a dictionary entry with meanings and kanji readings.">
+              <img class="shot shot-a" src="assets/img/projects/watch-learn/transcription-1600.webp" alt="" width="1600" height="749">
+              <img class="shot shot-b" src="assets/img/projects/watch-learn/dictionary-1600.webp" alt="" width="1600" height="799" loading="lazy">
+              <span class="ripple"></span>
+              <span class="cursor-pt"><svg viewBox="0 0 24 24"><path d="M4 2l15 11-6.5 1.2L16 21l-3 1.3-3.4-6.9L4 20z" fill="#111" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+              <span class="demo-caption c1">Synced transcript: kanji · kana · romaji · translation</span>
+              <span class="demo-caption c2">Tap any word → instant dictionary</span>
+              <div class="splash">
+                <div>
+                  <img src="assets/img/projects/watch-learn/logo.png" alt="" width="128" height="128">
+                  <strong>Watch &amp; Learn</strong>
+                  <span>Nihongo · 日本語</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div>
+              <h3>about</h3>
+              <p>
+                A web app for learning Japanese from real content. Upload a video or audio file, or record a browser tab
+                (YouTube, Netflix, an online class), and get a transcript synced to the audio, with kanji, kana, romaji and
+                a translation for every line.
+              </p>
+              <p>
+                Every word is clickable and opens a built-in dictionary entry. You can save words to your own study lists,
+                so watching a video becomes a vocabulary session.
+              </p>
+            </div>
+            <div>
+              <h3>features</h3>
+              <ul class="feature-list">
+                <li><span><strong>Word-by-word sync:</strong> the spoken word lights up as the video plays; click a timestamp to replay it.</span></li>
+                <li><span><strong>Four layers:</strong> kanji, kana, romaji and translation in any combination, into dozens of languages.</span></li>
+                <li><span><strong>Built-in dictionary:</strong> meanings, reading, dictionary form and kanji on/kun readings.</span></li>
+                <li><span><strong>Vocabulary by JLPT level</strong> (N5–N1) and saved words organized in folders.</span></li>
+                <li><span><strong>Translated subtitles</strong> over the video, including fullscreen.</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="shots">
+            <figure>
+              <button type="button" data-full="assets/img/projects/watch-learn/transcription-1600.webp" aria-label="Enlarge screenshot: synced transcription">
+                <img src="assets/img/projects/watch-learn/transcription-800.webp" srcset="assets/img/projects/watch-learn/transcription-800.webp 800w, assets/img/projects/watch-learn/transcription-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 540px" alt="Watch &amp; Learn transcription view: Japanese dialogue with color-coded words, kana reading, romaji and English translation per line, with timestamps." width="800" height="375" loading="lazy">
+              </button>
+              <figcaption>Transcription with kanji, kana, romaji and translation, synced to timestamps.</figcaption>
+            </figure>
+            <figure>
+              <button type="button" data-full="assets/img/projects/watch-learn/dictionary-1600.webp" aria-label="Enlarge screenshot: dictionary popup">
+                <img src="assets/img/projects/watch-learn/dictionary-800.webp" srcset="assets/img/projects/watch-learn/dictionary-800.webp 800w, assets/img/projects/watch-learn/dictionary-1600.webp 1600w" sizes="(max-width: 900px) 100vw, 540px" alt="Watch &amp; Learn dictionary popup for 教室 (kyoushitsu): meanings, part of speech, kanji with on and kun readings, and a save-to-folder button." width="800" height="399" loading="lazy">
+              </button>
+              <figcaption>Tap a word: dictionary entry with kanji breakdown, savable to your lists.</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>More code on GitHub</h2>
+            <p>Open-source experiments and tools, synced live from my GitHub profile.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="github.html">See repositories →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox">
+    <form method="dialog"><button aria-label="Close">✕ Close</button></form>
+    <img src="" alt="">
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span id="year">2026</span> Luiz Ricardo E. de Souza · Built with plain HTML, CSS &amp; JS</span>
+      <div class="social">
+        <a href="https://github.com/lricardoevsouza" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+        <a href="https://www.linkedin.com/in/luiz-ricardo-souza-735220182/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
+        <a href="mailto:luizricardoevangelista12@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/projects.js" defer></script>
+</body>
+</html>
