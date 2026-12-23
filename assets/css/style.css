@@ -321,7 +321,7 @@ p  { margin: 0 0 1em; }
    ========================================================= */
 .project { padding: 28px; }
 .project-head { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-bottom: 24px; }
-.project-head .logo { width: 64px; height: 64px; border-radius: 16px; flex: none; box-shadow: 0 8px 28px rgba(198, 40, 40, .35); }
+.project-head .logo { width: 64px; height: 64px; border-radius: 16px; flex: none; box-shadow: 0 8px 28px rgba(194, 59, 46, .4); }
 .project-head .titles { flex: 1; min-width: 220px; }
 .project-head h2 { margin: 0 0 2px; font-size: clamp(1.4rem, 3vw, 1.9rem); }
 .project-head .tagline { color: var(--muted); margin: 0; }
@@ -359,14 +359,14 @@ p  { margin: 0 0 1em; }
 }
 .demo-toggle:hover { color: var(--text); }
 
-.stage { position: relative; aspect-ratio: 2524 / 1182; background: #fff; overflow: hidden; --dur: 12s; --tx: 28.8%; --ty: 20.6%; }
+.stage { position: relative; aspect-ratio: 16 / 10; background: #FBF6EE; overflow: hidden; --dur: 12s; --tx: 59.7%; --ty: 46.4%; }
 .stage > * { position: absolute; animation-duration: var(--dur); animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
 .stage.paused > *, .stage.paused .splash * { animation-play-state: paused; }
 .stage img.shot { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left top; }
 
 .splash {
   inset: 0; display: grid; place-items: center; text-align: center; color: #fff;
-  background: radial-gradient(circle at 50% 40%, #e53935, #b71c1c 70%);
+  background: radial-gradient(circle at 65% 30%, #e0584a, #C23B2E 45%, #8f2219 100%);
   animation-name: splash;
 }
 .splash img { width: clamp(56px, 10vw, 120px); height: auto; display: block; border-radius: 22%; margin: 0 auto 12px; box-shadow: 0 12px 40px rgba(0,0,0,.3); animation: logo-pop var(--dur) infinite ease-out; }
@@ -415,10 +415,10 @@ p  { margin: 0 0 1em; }
 .shots figure { margin: 0; }
 .shots button {
   display: block; width: 100%; padding: 0; border: 1px solid var(--border); border-radius: var(--radius-sm);
-  overflow: hidden; cursor: zoom-in; background: #fff; transition: border-color .15s ease, transform .15s ease;
+  overflow: hidden; cursor: zoom-in; background: #FBF6EE; transition: border-color .15s ease, transform .15s ease;
 }
 .shots button:hover { border-color: #33476a; transform: translateY(-2px); }
-.shots img { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; object-position: left top; }
+.shots img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center top; }
 .shots figcaption { color: var(--muted); font-size: .88rem; margin-top: 8px; }
 
 .lightbox { border: 0; padding: 0; background: transparent; max-width: min(1400px, 94vw); }
@@ -438,7 +438,8 @@ p  { margin: 0 0 1em; }
 
 /* Narrow screens: crop the demo to the left part of the app so text stays readable */
 @media (max-width: 640px) {
-  .stage { aspect-ratio: 4 / 3; --tx: 46.1%; }
+  .stage { aspect-ratio: 4 / 3; --tx: 51.6%; }
+  .stage img.shot { object-position: right top; }
   .demo-caption { left: 8px; bottom: 8px; right: 8px; font-size: .7rem; padding: 5px 8px; }
   .demo-url .proto { display: none; }
   .demo-bar { padding: 8px 10px; }
